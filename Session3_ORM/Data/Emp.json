@@ -1,0 +1,29 @@
+[
+  {
+    
+    "Name": "Ahmed Hassan",
+    "Age": 30,
+    "email": "ahmed.hassan@example.com",
+    "dept_Id": 10
+  },
+  {
+
+    "Name": "Salma Reda",
+    "Age": 27,
+    "email": "salma.reda@example.com",
+    "dept_Id": 20
+  },
+  {
+   
+    "Name": "Omar Ali",
+    "Age": 35,
+    "email": "omar.ali@example.com",
+    "dept_Id": 10
+  },
+  {
+    "Name": "Nour Mohamed",
+    "Age": 29,
+    "email": "nour.mohamed@example.com",
+    "dept_Id": 20
+  }
+]
