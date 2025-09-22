@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36408.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Session3_ORM", "Session3_ORM\Session3_ORM.csproj", "{7340AF36-6679-4D2D-BC09-CFB198A8CAAC}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InhertanceMapping", "InhertanceMapping\InhertanceMapping.csproj", "{44C66237-F383-46C1-966C-5C460694912C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Database First", "Database First\Database First.csproj", "{09D9AB10-E0F6-4B1E-AC94-F6AE165ABA1D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{7340AF36-6679-4D2D-BC09-CFB198A8CAAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7340AF36-6679-4D2D-BC09-CFB198A8CAAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7340AF36-6679-4D2D-BC09-CFB198A8CAAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44C66237-F383-46C1-966C-5C460694912C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44C66237-F383-46C1-966C-5C460694912C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44C66237-F383-46C1-966C-5C460694912C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44C66237-F383-46C1-966C-5C460694912C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09D9AB10-E0F6-4B1E-AC94-F6AE165ABA1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09D9AB10-E0F6-4B1E-AC94-F6AE165ABA1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09D9AB10-E0F6-4B1E-AC94-F6AE165ABA1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09D9AB10-E0F6-4B1E-AC94-F6AE165ABA1D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
