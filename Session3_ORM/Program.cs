@@ -41,7 +41,6 @@ DBContext context = new DBContext();
 //}
 //}
 #endregion
-
 #region join
 //var query = (from employee in context.Employees.AsNoTracking()
 //             join department in context.Departments.AsNoTracking()
